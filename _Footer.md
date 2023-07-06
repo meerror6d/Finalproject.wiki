@@ -25,6 +25,7 @@
 
 # Important links:
 * <a href="https://github.com/meerror6d/Finalproject/raw/master/Screenshot/UML.png" height = "200px" width="400px"> UML Design </a>
+* <a href="https://github.com/meerror6d/Finalproject/wiki/Mockup-Design" height = "200px" width="400px"> UML Design </a>
 
 
 
