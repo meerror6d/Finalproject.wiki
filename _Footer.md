@@ -30,12 +30,13 @@
 
 
 # Final Project video:
+*  <a href="https://www.youtube.com/watch?v=4p41u8eQykI">FinalProject_Video</a>
 
 
 
 
 # Testing Video (Unit Test, UI test):
-*  <a href="https://youtu.be/QNsUfdmQwgQ">UI_Test</a>
-*  <a href="https://youtu.be/YtzPtDhfXHk">Unit_Test</a>
-*  <a href="https://www.youtube.com/watch?v=4p41u8eQykI">FinalProject_Test</a>
+*  <a href="https://youtu.be/QNsUfdmQwgQ">UI_Test Video</a>
+*  <a href="https://youtu.be/YtzPtDhfXHk">Unit_Test Video</a>
+
 
