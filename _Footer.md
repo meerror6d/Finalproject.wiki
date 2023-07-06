@@ -7,8 +7,8 @@
  </tr>
 
 <tr> 
-  <td>Name: Sadia Afrin </td>
-  <td>Name: Sabnaj Akter </td>
+  <td><b>Name:</b> Sadia Afrin </td>
+  <td><b>Name:</b> Sabnaj Akter </td>
  </tr>
 
 </table>
