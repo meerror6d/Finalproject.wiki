@@ -2,8 +2,8 @@
 
 <table>
 <tr> 
-  <td><img src = "https://github.com/meerror6d/Finalproject/blob/master/sornaly.jpg" height = "500px" width="300px"/></td>
-  <td><img src = "https://github.com/meerror6d/Finalproject/blob/master/sabnaj.jpg" height = "500px" width="300px"/></td>
+  <td><img src = "https://github.com/meerror6d/Finalproject/blob/master/sornaly.jpg" height = "500px" width="350px"/></td>
+  <td><img src = "https://github.com/meerror6d/Finalproject/blob/master/sabnaj.jpg" height = "500px" width="350px"/></td>
  </tr>
 
 <tr> 
