@@ -6,4 +6,9 @@
   <td><img src = "https://github.com/meerror6d/Finalproject/blob/master/sabnaj.jpg" height = "500px" width="400px"/></td>
  </tr>
 
+<tr> 
+  <td>Name: Sadia Afrin </td>
+  <td>Name: Sabnaj Akter </td>
+ </tr>
+
 </table>
