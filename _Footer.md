@@ -12,8 +12,13 @@
  </tr>
 
 <tr> 
-  <td><b>Roll: </b> 1907037 </td>
+  <td><b>Roll: </b> <a href="https://github.com/meerror6d">Sornaly </a> </td>
   <td><b>Roll: </b> 1907042 </td>
+ </tr>
+
+<tr> 
+  <td><b>Github profile:</b> Sadia Afrin </td>
+  <td><b>Github profile:</b> Sabnaj Akter </td>
  </tr>
 
 </table>
